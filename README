@@ -1,0 +1,132 @@
+# Arquitetas do Bit
+
+<p align="center">
+  Projeto desenvolvido para destacar mulheres que marcaram a história da tecnologia e inspirar novas gerações.
+</p>
+
+---
+
+## Sobre o Projeto
+
+O **Arquitetas do Bit** é um projeto educativo desenvolvido com o objetivo de valorizar a participação feminina na tecnologia, apresentando mulheres que fizeram contribuições importantes para a computação, programação e inovação tecnológica.
+
+O projeto foi inicialmente criado no **Figma**, onde planejamos toda a identidade visual, estrutura e experiência do usuário. Após a finalização do protótipo, transformamos o design em um site funcional utilizando **HTML5** e **CSS3**.
+
+Durante o desenvolvimento, buscamos unir:
+- Design moderno
+- Organização visual
+- Responsividade
+- Conteúdo educativo
+- Prática de desenvolvimento web
+
+---
+
+## Protótipo no Figma
+
+O layout foi desenvolvido no Figma com foco em:
+- Paleta de cores harmoniosa
+- Interface intuitiva
+- Organização das informações
+- Experiência do usuário
+
+---
+
+## Desenvolvimento Web
+
+Após a etapa de prototipação, o projeto foi desenvolvido utilizando:
+
+- HTML5
+- CSS3
+
+Aplicando conceitos como:
+- Estruturação semântica
+- Responsividade
+- Flexbox
+- Organização de componentes
+- Estilização moderna
+
+---
+
+## Mulheres Apresentadas no Projeto
+
+### Ada Lovelace
+Considerada a primeira programadora da história.
+
+### Grace Hopper
+Criadora de importantes conceitos da programação moderna.
+
+### Margaret Hamilton
+Responsável pelo software da missão Apollo 11 da NASA.
+
+### Radia Perlman
+Conhecida como a “mãe da internet” por suas contribuições para redes de computadores.
+
+---
+
+## Objetivos do Projeto
+
+- Valorizar mulheres na tecnologia
+- Desenvolver habilidades em HTML e CSS
+- Transformar um protótipo do Figma em um site funcional
+- Praticar conceitos de UI/UX
+- Incentivar mais mulheres na área da tecnologia
+
+---
+
+## Tecnologias Utilizadas
+
+| Tecnologia | Função |
+|---|---|
+| Figma | Protótipo e Design |
+| HTML5 | Estrutura do site |
+| CSS3 | Estilização e Responsividade |
+
+---
+
+## Aprendizados
+
+Com este projeto aprendemos:
+
+- Planejamento de interfaces
+- Criação de layouts no Figma
+- Estruturação semântica em HTML
+- Estilização com CSS
+- Responsividade
+- Organização de projetos
+- Trabalho em equipe
+
+---
+
+## Quem Somos
+
+Somos estudantes do **SENAI**, desenvolvendo projetos com foco em aprendizado prático, criatividade e desenvolvimento de habilidades na área da tecnologia.
+
+Este projeto foi criado como forma de aplicar nossos conhecimentos em:
+- Desenvolvimento Front-End
+- Design de Interfaces
+- Organização de Projetos
+- Programação Web
+
+Além do aprendizado técnico, também buscamos criar um projeto com impacto educativo e social.
+
+---
+
+## Preview do Projeto
+
+<p align="center">
+  <img src="./preview.png" alt="Preview do projeto" width="700">
+</p>
+
+---
+
+## Conclusão
+
+O **Arquitetas do Bit** representa mais do que um projeto escolar: é uma homenagem às mulheres que ajudaram a construir a tecnologia que utilizamos hoje.
+
+Além disso, o projeto permitiu desenvolver conhecimentos em design e programação, transformando ideias criadas no Figma em um site funcional e informativo.
+
+---
+
+<p align="center">
+  Desenvolvido por estudantes do SENAI
+</p>
